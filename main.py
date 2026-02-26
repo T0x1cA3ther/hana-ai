@@ -1,3 +1,4 @@
+from core import memory_handler
 def main():
     print("Hana environment initialized.")
     while True:
