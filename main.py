@@ -6,6 +6,11 @@ def main():
         if user.lower() in {"exit", "quit", "end"}:
             print("Ending session.")
             break
+
+        timestamp = input("Enter time: ")
+        user_input = input("User input: ")
+        hana_response = input("Hana response: ")
+        memory_handler.insert_data(timestamp, user_input, hana_response)
         print("Echo:", user)
 
 if __name__ == "__main__":
