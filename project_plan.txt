@@ -1,0 +1,34 @@
+Hana AI Companion Project Plan
+
+1. Interactive Loop
+   - CLI loop works
+   - User can type input
+   - User can exit with "exit", "quit", or "end"
+
+2. Memory System
+   - Decide storage format (JSON or SQLite)
+   - Save each user input
+   - Retrieve past inputs
+   - Display last N messages on request
+
+3. Response Function / Simple Language Model
+   - Start with rule-based responses
+   - Echo user input
+   - Random predefined phrases
+   - Keyword triggers
+
+4. Personality / Mood Layer
+   - Introduce traits (calm, playful, curious)
+   - Affect phrasing and style
+   - Optional emojis or personality markers
+
+5. Tiny N-Gram Model (Optional)
+   - Bigram or trigram model
+   - Train on free text (Project Gutenberg)
+   - Generates simple sentences
+   - Helps understand language prediction
+
+6. Integration
+   - Combine memory + response + personality
+   - Test each module independently
+   - Confirm interaction feels cohesive
