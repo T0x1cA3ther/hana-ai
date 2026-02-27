@@ -1,6 +1,7 @@
 from core import memory_handler
 def main():
     print("Hana environment initialized.")
+    memory_handler.delete_row(1)
     while True:
         user = input("> ")
         if user.lower() in {"exit", "quit", "end"}:

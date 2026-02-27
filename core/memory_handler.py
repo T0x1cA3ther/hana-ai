@@ -65,3 +65,13 @@ def read_row():
     cursor.close()
     conn.close()
     return data
+
+def delete_row(id):
+    conn = sqlite3.connect('memory.db')
+    cursor = conn.cursor()
+
+    sql_deletion = '''DELETE FROM memory WHERE id = ?'''
+    cursor.execute(sql_deletion, (id,))
+    conn.commit()
+    cursor.close()
+    conn.close()
