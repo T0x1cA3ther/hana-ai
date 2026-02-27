@@ -29,3 +29,39 @@ def insert_data(timestamp, user_input, response):
     conn.commit()
     cursor.close()
     conn.close()
+
+def read_all_data():
+    conn = sqlite3.connect('memory.db')
+    cursor = conn.cursor()
+
+    sql_selection = '''SELECT * FROM memory'''
+    cursor.execute(sql_selection)
+    data = cursor.fetchall()
+    conn.commit()
+    cursor.close()
+    conn.close()
+    return data
+
+def read_data_rows(size):
+    conn = sqlite3.connect('memory.db')
+    cursor = conn.cursor()
+
+    sql_selection = '''SELECT * FROM memory'''
+    cursor.execute(sql_selection)
+    data = cursor.fetchmany(size)
+    conn.commit()
+    cursor.close()
+    conn.close()
+    return data
+
+def read_row():
+    conn = sqlite3.connect('memory.db')
+    cursor = conn.cursor()
+
+    sql_selection = '''SELECT * FROM memory'''
+    cursor.execute(sql_selection)
+    data = cursor.fetchone()
+    conn.commit()
+    cursor.close()
+    conn.close()
+    return data
